@@ -83,7 +83,7 @@ We welcome contributions from the community! Whether you're sharing new best pra
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
+This project is licensed under the MITNC-1.0 License - see the [LICENSE](./LICENSE) file for details.
 
 ---
 
@@ -172,4 +172,4 @@ Vibe Coding 建立在十大黄金法则基础上，这些原则指导人机在�
 
 ## 许可证
 
-本项目采用MIT许可证 - 详情请参阅[LICENSE](./LICENSE)文件。
+本项目采用MITNC-1.0许可证 - 详情请参阅[LICENSE](./LICENSE)文件。
